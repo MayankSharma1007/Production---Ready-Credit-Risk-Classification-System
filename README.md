@@ -175,18 +175,31 @@ The model can be deployed as:
 T2_Project_MayankSharma/
 │
 ├── Notebooks/
-│ ├── 01_EDA_Preprocessing.ipynb
-│ ├── 02_Model_Development.ipynb
-│ └── 03_Model_Evaluation.ipynb
+│   ├── 01_EDA_Preprocessing.ipynb
+│   ├── 02_Model_Development.ipynb
+│   └── 03_Model_Evaluation.ipynb
 │
 ├── Data/
+│   ├── german_credit_data.csv
+│   ├── X_train.csv
+│   ├── X_test.csv
+│   ├── y_train.csv
+│   └── y_test.csv
 │
 ├── Models/
+│   ├── logistic_regression.pkl
+│   ├── decision_tree.pkl
+│   ├── random_forest.pkl
+│   └── xgboost.pkl
 │
 ├── Visualizations/
+│   ├── target_distribution.png
+│   ├── confusion_matrices.png
+│   ├── roc_curves.png
+│   └── feature_importance.png
 │
 └── Report/
-└── Technical_Report.pdf
+    └── Technical_Report.pdf
 
 
 ---
