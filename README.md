@@ -1,200 +1,183 @@
-#🏦 Credit Risk Classification System
-#End-to-End Machine Learning Pipeline for Loan Default Prediction
-📌 Project Overview
+# 🏦 Credit Risk Classification System  
+## End-to-End Machine Learning Pipeline for Loan Default Prediction
+
+---
+
+## 📌 Project Overview
 
 This project presents a complete end-to-end machine learning pipeline developed to automate credit risk assessment for a digital lending platform. The primary objective was to replace slow and inconsistent manual loan evaluation processes with a fast, scalable, and data-driven predictive system.
 
-The solution predicts whether a loan applicant is likely to repay (good) or default (bad) based on demographic and financial attributes. The final system is designed to generate real-time predictions while minimizing financial risk for the organization.
+The solution predicts whether a loan applicant is likely to repay (**good**) or default (**bad**) based on demographic and financial attributes. The final system is designed to generate real-time predictions while minimizing financial risk for the organization.
 
-🎯 Business Objective
+---
+
+## 🎯 Business Objective
 
 Financial institutions face significant challenges in identifying high-risk applicants during loan approval. Manual processes are:
 
-Time-consuming (3–5 days per application)
-
-Inconsistent across decision-makers
-
-Difficult to scale
-
-Prone to financial losses due to undetected defaults
+- Time-consuming (3–5 days per application)  
+- Inconsistent across decision-makers  
+- Difficult to scale  
+- Prone to financial losses due to undetected defaults  
 
 The goal of this project was to:
 
-Automate credit risk prediction
+- Automate credit risk prediction  
+- Achieve at least **75% recall** for default cases  
+- Enable predictions in under one second  
+- Maintain interpretability and reliability  
 
-Achieve at least 75% recall for default cases
+---
 
-Enable predictions in under one second
+## 📊 Dataset Information
 
-Maintain interpretability and reliability
+The project uses the **German Credit Risk Dataset**, which contains 1,000 loan applications labeled as either:
 
-📊 Dataset Information
+- **Good** – Creditworthy applicant  
+- **Bad** – Default risk  
 
-The project uses the German Credit Risk Dataset, which contains 1,000 loan applications labeled as either:
+### Key Features
 
-Good – Creditworthy applicant
+- Age  
+- Job category  
+- Housing type  
+- Saving accounts  
+- Checking account balance  
+- Credit amount  
+- Loan duration  
+- Loan purpose  
 
-Bad – Default risk
+---
 
-Key Features Include:
-
-Age
-
-Job category
-
-Housing type
-
-Saving accounts
-
-Checking account balance
-
-Credit amount
-
-Loan duration
-
-Loan purpose
-
-🔍 Project Workflow
+## 🔍 Project Workflow
 
 This project follows the complete machine learning lifecycle:
 
-1️⃣ Exploratory Data Analysis (EDA)
+### 1️⃣ Exploratory Data Analysis (EDA)
 
-Identified patterns between financial attributes and default risk
+- Identified patterns between financial attributes and default risk  
+- Analyzed class distribution  
+- Studied correlations and feature behavior  
+- Generated visualizations including histograms, boxplots, heatmaps, ROC curves, and confusion matrices  
 
-Analyzed class distribution
+---
 
-Studied correlations and feature behavior
+### 2️⃣ Data Preprocessing
 
-Generated visualizations including histograms, boxplots, heatmaps, ROC curves, and confusion matrices
+- Handled missing values in savings and checking accounts  
+- Applied encoding to categorical variables  
+- Standardized numerical features where required  
+- Performed an 80–20 train-test split  
 
-2️⃣ Data Preprocessing
+---
 
-Handled missing values in savings and checking accounts
-
-Applied encoding to categorical variables
-
-Standardized numerical features where required
-
-Performed 80–20 train-test split
-
-3️⃣ Feature Engineering
+### 3️⃣ Feature Engineering
 
 Created additional meaningful features to improve predictive performance, including:
 
-Credit-to-Duration Ratio
+- Credit-to-Duration Ratio  
+- Age Group categories  
+- High-Risk Loan Purpose indicator  
+- Account Stability Score  
 
-Age Group categories
+---
 
-High-Risk Loan Purpose indicator
-
-Account Stability Score
-
-4️⃣ Model Development
+### 4️⃣ Model Development
 
 Four classification models were implemented and compared:
 
-Logistic Regression
+- Logistic Regression  
+- Decision Tree  
+- Random Forest  
+- XGBoost  
 
-Decision Tree
+---
 
-Random Forest
+### 5️⃣ Hyperparameter Tuning
 
-XGBoost
+- Applied GridSearchCV with 5-fold cross-validation  
+- Optimized models using **Recall** as the primary scoring metric  
+- Selected best-performing hyperparameters  
 
-5️⃣ Hyperparameter Tuning
+---
 
-Applied GridSearchCV with 5-fold cross-validation
+### 6️⃣ Experiment Tracking
 
-Optimized models using Recall as the primary scoring metric
+MLflow was used to log:
 
-Selected best-performing hyperparameters
+- Hyperparameters  
+- Evaluation metrics  
+- Model artifacts  
 
-6️⃣ Experiment Tracking
+This ensured reproducibility and structured experiment tracking.
 
-Used MLflow to log:
+---
 
-Hyperparameters
-
-Evaluation metrics
-
-Model artifacts
-
-Ensured reproducibility and structured experiment tracking
-
-7️⃣ Model Evaluation
+### 7️⃣ Model Evaluation
 
 Models were evaluated using:
 
-Accuracy
+- Accuracy  
+- Precision  
+- Recall  
+- F1 Score  
+- AUC-ROC  
 
-Precision
+Special emphasis was placed on **Recall**, as failing to detect a defaulter leads to direct financial loss.
 
-Recall
+---
 
-F1 Score
+## 🏆 Final Model Selection
 
-AUC-ROC
+The **Random Forest** model demonstrated the best overall performance.
 
-Special emphasis was placed on Recall, as failing to detect a defaulter leads to direct financial loss.
+### Why Random Forest?
 
-🏆 Final Model Selection
-
-The Random Forest model demonstrated the best overall performance.
-
-Why Random Forest?
-
-Achieved recall greater than 75% for default cases
-
-Maintained strong AUC-ROC performance
-
-Balanced precision and recall effectively
-
-More stable than Decision Tree
-
-More interpretable than XGBoost
+- Achieved recall greater than 75% for default cases  
+- Maintained strong AUC-ROC performance  
+- Balanced precision and recall effectively  
+- More stable than Decision Tree  
+- More interpretable than XGBoost  
 
 This model was selected for potential deployment.
 
-🚀 Business Impact
+---
+
+## 🚀 Business Impact
 
 The proposed solution enables:
 
-Instant credit risk prediction (< 1 second)
+- Instant credit risk prediction (< 1 second)  
+- Reduced financial loss from defaults  
+- Faster loan approvals  
+- Improved decision consistency  
+- Scalable processing of large application volumes  
 
-Reduced financial loss from defaults
+---
 
-Faster loan approvals
-
-Improved decision consistency
-
-Scalable processing of large application volumes
-
-🛠 Deployment Strategy
+## 🛠 Deployment Strategy
 
 The model can be deployed as:
 
-A REST API using FastAPI
+- A REST API using FastAPI  
+- Hosted on AWS EC2 or Google Cloud  
+- Containerized using Docker  
 
-Hosted on AWS EC2 or Google Cloud
+### Monitoring Recommendations
 
-Containerized using Docker
+- Track recall and AUC periodically  
+- Monitor data drift using stability metrics  
+- Retrain the model quarterly or when performance declines  
 
-Monitoring Recommendations:
+---
 
-Track recall and AUC periodically
-
-Monitor data drift using stability metrics
-
-Retrain the model quarterly or when performance declines
-
-📁 Project Structure
+## 📁 Project Structure
 T2_Project_MayankSharma/
 │
 ├── Notebooks/
-│   ├── 01_EDA_Preprocessing.ipynb
-│   ├── 02_Model_Development.ipynb
-│   └── 03_Model_Evaluation.ipynb
+│ ├── 01_EDA_Preprocessing.ipynb
+│ ├── 02_Model_Development.ipynb
+│ └── 03_Model_Evaluation.ipynb
 │
 ├── Data/
 │
@@ -203,31 +186,31 @@ T2_Project_MayankSharma/
 ├── Visualizations/
 │
 └── Report/
-    └── Technical_Report.pdf
-🧠 Key Learnings
+└── Technical_Report.pdf
 
-Importance of business-driven metric selection
 
-Practical application of hyperparameter tuning
+---
 
-Real-world experiment tracking with MLflow
+## 🧠 Key Learnings
 
-Model interpretability considerations
+- Importance of business-driven metric selection  
+- Practical application of hyperparameter tuning  
+- Real-world experiment tracking using MLflow  
+- Model interpretability considerations  
+- End-to-end pipeline reproducibility  
 
-End-to-end pipeline reproducibility
+---
 
-📌 Future Improvements
+## 📌 Future Improvements
 
-Cost-sensitive learning to penalize false negatives
+- Cost-sensitive learning to penalize false negatives  
+- Threshold tuning to further improve recall  
+- SHAP-based explainability for regulatory transparency  
+- Automated CI/CD pipeline for deployment  
+- Real-time monitoring dashboard  
 
-Threshold tuning to further improve recall
+---
 
-SHAP-based explainability for regulatory transparency
+## 👤 Author
 
-Automated CI/CD pipeline for deployment
-
-Real-time monitoring dashboard
-
-👤 Author
-
-Mayank Sharma
+**Mayank Sharma**
