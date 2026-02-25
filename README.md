@@ -172,34 +172,8 @@ The model can be deployed as:
 ---
 
 ## 📁 Project Structure
-T2_Project_MayankSharma/
-│
-├── Notebooks/
-│   ├── 01_EDA_Preprocessing.ipynb
-│   ├── 02_Model_Development.ipynb
-│   └── 03_Model_Evaluation.ipynb
-│
-├── Data/
-│   ├── german_credit_data.csv
-│   ├── X_train.csv
-│   ├── X_test.csv
-│   ├── y_train.csv
-│   └── y_test.csv
-│
-├── Models/
-│   ├── logistic_regression.pkl
-│   ├── decision_tree.pkl
-│   ├── random_forest.pkl
-│   └── xgboost.pkl
-│
-├── Visualizations/
-│   ├── target_distribution.png
-│   ├── confusion_matrices.png
-│   ├── roc_curves.png
-│   └── feature_importance.png
-│
-└── Report/
-    └── Technical_Report.pdf
+<img width="618" height="1016" alt="image" src="https://github.com/user-attachments/assets/3df2379d-99ca-4e2b-a816-5c9f2784c41b" />
+
 
 
 ---
